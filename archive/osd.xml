@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/" xmlns:moz="http://www.mozilla.org/2006/browser/search/">
+	<ShortName>Juliana Ravelli</ShortName>
+	<Description>Search Juliana Ravelli - </Description>
+	<Contact>help@wordpress.com</Contact>
+	<Url type="application/atom+xml" template="https://julianaravelli.com/?s={searchTerms}&amp;feed=atom" />
+	<Url type="rss+xml" template="https://julianaravelli.com/?s={searchTerms}&amp;feed=rss2" />
+	<Url type="text/html" template="https://julianaravelli.com/?s={searchTerms}" method="GET" />
+	<Url type="application/opensearchdescription+xml" rel="self" template="https://julianaravelli.com/osd.xml" />
+	<LongName>Juliana Ravelli</LongName>
+	<Image height="16" width="16" type="image/vnd.microsoft.icon">https://julianaravelli.com/wp-content/uploads/2023/03/cropped-img-20181014-wa0003.jpg?w=16</Image>
+	<Image height="64" width="64" type="image/jpeg">https://julianaravelli.com/wp-content/uploads/2023/03/cropped-img-20181014-wa0003.jpg?w=64</Image>
+	<Query role="example" searchTerms="photography" />
+	<Tags>blog</Tags>
+	<Developer>Automattic</Developer>
+	<SyndicationRight>open</SyndicationRight>
+	<AdultContent>false</AdultContent>
+	<Language>en</Language>
+	<OutputEncoding>UTF-8</OutputEncoding>
+	<InputEncoding>UTF-8</InputEncoding>
+	<moz:SearchForm>https://julianaravelli.com</moz:SearchForm>
+</OpenSearchDescription>
